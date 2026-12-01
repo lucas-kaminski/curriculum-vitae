@@ -1,0 +1,7 @@
+[Unit]
+Description=Rebuild do CV na virada do mês (diário, pelo timer)
+
+[Service]
+Type=oneshot
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+ExecStart=/home/ubuntu/git/personal/curriculum-vitae/refresh.sh

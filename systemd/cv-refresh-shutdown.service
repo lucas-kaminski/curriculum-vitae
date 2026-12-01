@@ -1,0 +1,14 @@
+[Unit]
+Description=Rebuild do CV na virada do mês (ao desligar)
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+ExecStart=/bin/true
+# Stopping this unit is the run: it fires at logout/shutdown, while the network is still up.
+ExecStop=/home/ubuntu/git/personal/curriculum-vitae/refresh.sh
+TimeoutStopSec=120
+
+[Install]
+WantedBy=default.target

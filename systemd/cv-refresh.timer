@@ -1,0 +1,10 @@
+[Unit]
+Description=Rebuild do CV, todo dia às 12:00
+
+[Timer]
+OnCalendar=*-*-* 12:00:00
+# Same as the nightly backup: a missed run is covered by the shutdown one.
+Persistent=false
+
+[Install]
+WantedBy=timers.target
