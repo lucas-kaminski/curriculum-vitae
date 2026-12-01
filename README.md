@@ -22,4 +22,8 @@ GitHub release tagged with the day. Needs Google Chrome, poppler-utils and `gh`.
 A pre-commit hook in `.githooks` runs the build whenever `cv.html` is committed
 (enable it once with `git config core.hooksPath .githooks`).
 
+`refresh.sh` rebuilds and pushes when the month turns, since durations and
+"Last updated" only change then. Cron runs it hourly; it does nothing until the
+month changes.
+
 To tailor it for a role, copy `cv.html` and edit. Git history is the version log.
