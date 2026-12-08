@@ -3,8 +3,8 @@ Description=Rebuild do CV, todo dia às 12:00
 
 [Timer]
 OnCalendar=*-*-* 12:00:00
-# Same as the nightly backup: a missed run is covered by the shutdown one.
-Persistent=false
+# Persistent=true: the dev server rarely misses 12:00, but if it was down, run on boot.
+Persistent=true
 
 [Install]
 WantedBy=timers.target

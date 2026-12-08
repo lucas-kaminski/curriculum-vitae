@@ -23,9 +23,10 @@ A pre-commit hook in `.githooks` runs the build whenever `cv.html` is committed
 (enable it once with `git config core.hooksPath .githooks`).
 
 `refresh.sh` rebuilds and pushes when the month turns, since durations and
-"Last updated" only change then. User units in `systemd/` run it daily at 12:00
-and at shutdown; it does nothing until the month changes. Install once with
+"Last updated" only change then. The user timer in `systemd/` runs it daily at
+12:00 on the dev server; it does nothing until the month changes. Install once with
 `systemctl --user link $PWD/systemd/cv-refresh.service` and
-`systemctl --user enable --now $PWD/systemd/cv-refresh.timer $PWD/systemd/cv-refresh-shutdown.service`.
+`systemctl --user enable --now $PWD/systemd/cv-refresh.timer`. The
+`cv-refresh-shutdown.service` only makes sense on a machine that shuts down daily.
 
 To tailor it for a role, copy `cv.html` and edit. Git history is the version log.
