@@ -35,6 +35,7 @@
   li { orphans: 2; widows: 2; }
   .entry-head { position: relative; padding-right: 210px; text-align: left; }
   .entry-head b { font-weight: 700; }
+  .gloss { color: #777; font-size: 8.4pt; }
   .entry-head span { position: absolute; top: 0; right: 0; color: #555; white-space: nowrap; font-size: 8.4pt; text-align: right; line-height: 1.45; }
   .blurb { color: #555; font-size: 8.4pt; font-style: italic; text-align: left; }
   .title { font-weight: 700; text-align: left; }
@@ -74,8 +75,8 @@
 <header>
   <div>
     <h1>LUCAS KAMINSKI</h1>
-    <div class="role-sub">Backend &middot; Full-Stack &middot; Product</div>
     <div class="role">SOFTWARE ENGINEER</div>
+    <div class="role-sub">Backend &middot; Full-Stack</div>
   </div>
   <div class="contact">
     <a href="https://www.google.com/maps/place/S%C3%A3o+Francisco+do+Sul,+SC">São Francisco do Sul, SC, Brazil</a> <a href="https://time.is/UTC-3">(UTC-3)</a><br>
@@ -89,7 +90,7 @@
 crypto and logistics, including joining a startup as its first engineer and helping grow the
 team to 10+ developers. Involved in every stage of the work, from understanding the problem
 with founders and operations to building, shipping and maintaining it in production. Currently
-building AI features in production, such as Bento's support chat.</p>
+writing a <a href="https://lucas-kaminski.dev/blog/">blog</a> that shares lessons on engineering, AI and product.</p>
 
 <h2>SKILLS</h2>
 <dl class="kv">
@@ -109,22 +110,21 @@ building AI features in production, such as Bento's support chat.</p>
   <div class="title">Senior Backend Software Engineer</div>
   <div class="blurb">Logistics tech startup powering over 80% of food deliveries in the Cayman Islands</div>
   <ul>
-    <li>Moved business rules from the frontend to the backend and merged APIs duplicated across separate repos into one NestJS monolith, used by the mobile app, the web app, internal tools and third-party systems such as POSs. This ended bugs from rules diverging between APIs, and a change now ships once instead of as one task per project.</li>
-    <li>Built and maintained the whole GCP infrastructure in Terraform, from Cloud Run, GKE and Pub/Sub to Firestore and the load balancer. Staging and production have zero drift, and any new resource is a few lines of auditable code instead of clicks in a console.</li>
-    <li>Built Benny, the AI layer behind support chat, menu copy, food photo retouching and reading invoices, photos and screenshots. In support, Benny answers first, which reduced response time and improved customer satisfaction. The rest reaches dispatchers with full context and a clear next action, so they can focus on coordinating drivers.</li>
-    <li>Deployed a custom GL-based tile server for map visualization, ending the 429 errors, cost and uncertain availability of third-party providers such as OpenStreetMap.</li>
+    <li>Moved business rules from the frontend to the backend and merged APIs duplicated across separate repos into one NestJS monolith that serves every client, from the customer apps to internal tools and third-party integrations. This ended bugs from rules diverging between APIs, and a change now ships once instead of as one task per project.</li>
+    <li>Owned the whole GCP infrastructure in Terraform, from Cloud Run, GKE and Pub/Sub to Firestore and the load balancer, along with IAM, service accounts and secrets. Staging and production have zero drift, and every resource and permission is a few lines of auditable code instead of clicks in a console.</li>
+    <li>Built Benny, the AI layer behind support chat, menu copy, food photo retouching and reading invoices, photos and screenshots. In WhatsApp support, Benny answers first, which reduced response time and improved customer satisfaction. The rest reaches dispatchers with full context and a clear next action, so they solve the customer's problem faster.</li>
+    <li>Shipped the Partners API, which lets any external system, such as a merchant's POS, run its orders in Bento, opening a new revenue stream for the company.</li>
   </ul>
 </div>
 
 <div class="entry">
   <div class="entry-head"><b><a href="https://financialmove.com.br/">Financial Move</a></b><span data-from="2022-06" data-to="2025-05">Remote &middot; 06/2022 to 05/2025</span></div>
   <div class="title">Junior IV Backend &rarr; Senior I Full-Stack Software Engineer</div>
-  <div class="blurb">EdTech and FinTech startup focused on cryptocurrencies and Web3</div>
+  <div class="blurb">Brazilian EdTech and FinTech startup focused on cryptocurrencies and Web3</div>
   <ul>
-    <li>Led backend and full-stack products for crypto conversational bots, trading platforms and exchange integrations, used by 10,000+ monthly active users and 50+ employees.</li>
-    <li>Built the ETL pipeline behind the internal APIs and the Power BI dashboards leadership used to make decisions. Scheduled jobs pulled data from many sources in different formats, and DDD with a ubiquitous language turned it all into one domain model.</li>
-    <li>Built the real-time market data pipeline consuming Binance and Bybit APIs, used by every product for live prices, bot replies and price alerts. Managed the cloud infrastructure across AWS, GCP, MongoDB Atlas and Vercel, keeping costs under control.</li>
-    <li>Joined as the first engineer and shaped hiring and technical direction as the company grew to 10+ developers.</li>
+    <li>Designed the company's data pipelines, from the ETL that gave the C-level one clear view of the business in Power BI to the real-time exchange feed behind live prices, bot replies and price alerts in every product.</li>
+    <li>Joined as the first engineer, shaped hiring and technical direction, and led backend and full-stack products for crypto conversational bots, trading platforms and exchange integrations, used by 10,000+ monthly active users and 50+ employees.</li>
+    <li>Managed cloud infrastructure on AWS, GCP, MongoDB Atlas and Vercel, keeping costs down.</li>
   </ul>
 </div>
 
@@ -133,9 +133,9 @@ building AI features in production, such as Bento's support chat.</p>
   <div class="title">Backend Developer Intern</div>
   <div class="blurb">R&amp;D hub of a multinational technology company, working on smart grid solutions</div>
   <ul>
-    <li>Developed ETL pipelines using Python and Oracle PL/SQL, integrating data into multiple client data warehouses.</li>
-    <li>Built SOAP web services in Java so IoT energy systems across Brazilian states could talk to each other.</li>
-    <li>Created REST APIs with JavaScript and Express.js for BI dashboards.</li>
+    <li>Developed ETL pipelines using Python and Oracle PL/SQL, integrating data into multiple client data warehouses that fed their own models and products.</li>
+    <li>Wrote SOAP web services in Java that connected IoT energy systems across Brazil into one monitored grid, so any point that went offline was caught and escalated quickly.</li>
+    <li>Created REST APIs with TypeScript and Express.js for internal dashboards.</li>
   </ul>
 </div>
 
@@ -144,51 +144,44 @@ building AI features in production, such as Bento's support chat.</p>
   <div class="title">Full-Stack Developer Intern</div>
   <div class="blurb">Microsoft Excel training and consulting company</div>
   <ul>
-    <li>Improved internal tools in TypeScript, React, Next.js, Express, Prisma, MySQL and Jest.</li>
+    <li>Improved internal and customer-facing edtech tools in TypeScript, React, Next.js, Express, Prisma, MySQL and Jest, making the course experience better for students.</li>
   </ul>
 </div>
 
 <h2>PROJECTS</h2>
 
 <div class="entry">
-  <div class="entry-head"><b><a href="https://meu.software">meu.software</a></b><span><a href="https://meu.software">meu.software</a></span></div>
-  <div class="blurb">My software studio</div>
+  <div class="entry-head"><b><a href="https://meu.software">meu.software</a></b> <i class="gloss">(my software)</i><span><a href="https://meu.software">meu.software</a></span></div>
+  <div class="blurb">Software studio</div>
   <ul>
-    <li>Self-hosted infrastructure behind its products, my personal site and private tools, built and operated solo.</li>
-    <li>Full-stack Python apps in FastAPI and Jinja, with SQLAlchemy and Alembic.</li>
-    <li>Full-stack TypeScript apps in Next.js.</li>
-    <li>SQL in PostgreSQL, NoSQL in MongoDB and Redis.</li>
-    <li>Self-managed VPS on Hostinger running Coolify, Docker and Traefik.</li>
-    <li>Deploys through GitHub Actions: images built in CI and rolled out by Coolify.</li>
-    <li>Uptime Kuma for availability; Grafana, Loki and Alloy for logs.</li>
-    <li>Layered backups to Backblaze B2.</li>
-    <li>Shared code is a versioned internal library rather than a separate service, so there is less to deploy and monitor.</li>
+    <li>Full-stack apps in FastAPI and Next.js, on PostgreSQL, MongoDB and Redis.</li>
+    <li>Hostinger VPS running Coolify and Traefik, with CI/CD in GitHub Actions that tests and deploys every change, monitoring in Grafana and Loki, and off-site backups.</li>
+    <li>Self-hosted infrastructure behind the company's products and personal software, built and operated as a solo developer.</li>
   </ul>
 </div>
 
 <div class="entry">
-  <div class="entry-head"><b><a href="https://meupropriobot.com.br">meupropriobot</a></b><span><a href="https://meupropriobot.com.br">meupropriobot.com.br</a></span></div>
-  <div class="blurb">Platform for paid communities</div>
+  <div class="entry-head"><b><a href="https://meupropriobot.com.br">meupropriobot</a></b> <i class="gloss">(my own bot)</i><span><a href="https://meupropriobot.com.br">meupropriobot.com.br</a></span></div>
+  <div class="blurb">White-label platform for paid communities</div>
   <ul>
-    <li>Runs paid communities on Telegram and Discord: access by plan, a members area, announcements and renewal reminders, under each community's own brand.</li>
-    <li>Live with a pilot community. Multi-tenant on PostgreSQL row-level security, with an MCP server so admins run it from their own AI agent.</li>
+    <li>Gives each community its own branded portal and checkout, where members subscribe, watch video courses unlocked by plan and open the community's tools and AI agents.</li>
+    <li>Telegram and Discord bots handle access, commands, announcements and renewal reminders, while admins run it all from their own AI agent through an MCP server.</li>
+    <li>Every community shares one PostgreSQL database, and row-level security makes sure none of them can read another's data.</li>
   </ul>
 </div>
 
 <div class="entry">
-  <div class="entry-head"><b><a href="https://bufunfa.meu.software">bufunfa</a></b><span><a href="https://bufunfa.meu.software">bufunfa.meu.software</a></span></div>
-  <div class="blurb">Household finance app</div>
+  <div class="entry-head"><b><a href="https://bufunfa.meu.software">bufunfa</a></b> <i class="gloss">(Brazilian slang for cash)</i><span><a href="https://bufunfa.meu.software">bufunfa.meu.software</a></span></div>
+  <div class="blurb">Personal finance app turned into a SaaS</div>
   <ul>
-    <li>Month-end forecast, receipts read by AI, and MCP for the user's own AI agent.</li>
+    <li>Shows what each account holds, whether the month closes and what is left ahead, with budgets, card statements, split expenses and receipts read by AI.</li>
+    <li>Paying users since November 2026, who can manage their money from their own AI agent.</li>
   </ul>
 </div>
 
 <div class="entry">
   <div class="entry-head"><b><a href="https://lucas-kaminski.dev">lucas-kaminski.dev</a></b><span><a href="https://lucas-kaminski.dev">lucas-kaminski.dev</a></span></div>
   <div class="blurb">Personal site and blog</div>
-  <ul>
-    <li>Self-hosted static site, with experience and projects kept in sync with this CV.</li>
-  </ul>
 </div>
 
 <h2>EDUCATION</h2>
